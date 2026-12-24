@@ -46,8 +46,6 @@ Draw a digit with your mouse, and a convolutional neural network guesses it. Tra
 - **Home automation:** a Python service I built to read my room temperature sensors, with a second iPhone widget to show them
 - **Next up:** backups for my data, and more home automation with Home Assistant
 
-Also on my desk: Java and UML, Ada, networking, computer architecture and formal logic with Rocq at school, plus a bit of local AI with Ollama.
-
 ## Tools
 
 **Languages**
@@ -55,11 +53,9 @@ Also on my desk: Java and UML, Ada, networking, computer architecture and formal
 ![Java](https://img.shields.io/badge/Java-1f2937?style=flat-square&logo=openjdk&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-1f2937?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-1f2937?style=flat-square&logo=javascript&logoColor=white)
-![Ada](https://img.shields.io/badge/Ada-1f2937?style=flat-square)
 
 **AI and web**
 ![PyTorch](https://img.shields.io/badge/PyTorch-1f2937?style=flat-square&logo=pytorch&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-1f2937?style=flat-square&logo=ollama&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-1f2937?style=flat-square&logo=fastapi&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-1f2937?style=flat-square&logo=nextdotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1f2937?style=flat-square&logo=postgresql&logoColor=white)
