@@ -20,21 +20,9 @@ Pixel animals drifting around your New Tab page: schools of fish that follow the
 
 `JavaScript` `WebExtensions`
 
-### [✏️ Drawn Number Guesser](https://github.com/lucasfernandes31/drawn-number-guesser)
-
-Draw a digit with your mouse, and a convolutional neural network guesses it. Trained on digits drawn in the same window.
-
-`Python` `PyTorch` `pygame`
-
 ## Right now
 
-**🏠 Building my home lab.** A mini PC running Debian at home, where I host my own services and learn system administration along the way.
-
-- **Docker Compose** for every service, each in its own folder
-- **Tailscale** for private access from my phone and laptop
-- **Glances** for monitoring, with the server's health in an iPhone widget
-- **Home automation:** a Python service I built to read my room temperature sensors, with a second iPhone widget to show them
-- **Next up:** backups for my data, and more home automation with Home Assistant
+🏠 Building my home lab: a Debian mini PC running my own services with Docker, from monitoring to home automation, with backups coming next.
 
 ## Tools
 
