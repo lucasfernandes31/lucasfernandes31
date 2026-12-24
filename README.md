@@ -6,14 +6,6 @@
 
 ## Projects
 
-### [🎵 Sillon](https://sillon-beta.vercel.app)
-
-A web app to rate songs and albums from 0.5 to 5 stars, follow friends and compare tastes. Tracks play a short preview, with a vinyl that slides out of its sleeve and spins while you listen. Music catalogue from the Deezer API, interface in French.
-
-**[Try it live](https://sillon-beta.vercel.app)**
-
-`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Tailwind CSS`
-
 ### 🏗️ BâtIA, [IA for Impact hackathon 2026](https://github.com/nneilime/Hackaton-IA4Impact)
 
 Built in 30 hours by a team of six for the Action Logement challenge. BâtIA predicts which boilers, heat pumps and lifts in a housing stock are likely to break down, explains why, and helps managers decide what to fix first.
@@ -27,8 +19,6 @@ Built in 30 hours by a team of six for the Action Logement challenge. BâtIA pre
 Pixel animals drifting around your New Tab page: schools of fish that follow the mouse, dragons that set the forest on fire. A port of an open source Chrome extension, with four extra animals.
 
 `JavaScript` `WebExtensions`
-
-<a href="https://github.com/lucasfernandes31/ascii-animal-firefox"><img src="https://raw.githubusercontent.com/lucasfernandes31/ascii-animal-firefox/main/docs/screenshots/butterflies.jpg" alt="Blue pixel butterflies around a search bar" width="600"></a>
 
 ### [✏️ Drawn Number Guesser](https://github.com/lucasfernandes31/drawn-number-guesser)
 
